@@ -1,0 +1,6 @@
+python anpr_v2.py --image car.jpg
+images
+python anpr_v2.py --video car.mp4
+video
+python anpr_v2.py --video
+webcam
